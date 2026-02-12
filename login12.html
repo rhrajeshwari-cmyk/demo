@@ -1,0 +1,66 @@
+<html lang="en">
+<head>
+  <title>Document</title>
+  <style>
+
+    body {
+      padding: 0px;
+      margin: 0px;
+      box-sizing: border-box;
+    }
+    .box {
+      width: 100%;
+      height:100vh;
+      background-color: cornflowerblue;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      }
+    img {
+      height: 100px;
+      width: 100px;
+      margin-bottom: 20px;
+    }
+    input {
+      border: 1px solid white;
+      height: 40px;
+      width: 300px;
+      margin-top: 20px;
+      padding-left: 10px;
+      background: transparent;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    #submit {
+      background-color: white;
+      color: cadetblue;
+      height: 40px;
+      width: 300px;
+      margin-top: 20px;
+      border: 0px !important;
+      border-radius: 5px;
+    }
+
+    #submit:hover {
+      background-color: blueviolet;
+    }
+
+    p {
+      color: white;
+      text-align: right;
+      width: 300px
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <img src="https://static.vecteezy.com/system/resources/previews/000/644/217/original/shopping-cart-icon-vector.jpg" alt="logo" />
+      <input name="username" type="text" placeholder="USERNAME" />
+      <input name="password" type="text" placeholder="PASSWORD" />
+    <button id="submit">LOGIN</button>
+    <p>Forgot Password?</p>
+  </div>
+</body>
+</html>

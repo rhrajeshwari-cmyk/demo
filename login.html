@@ -1,0 +1,71 @@
+<html lang="en">
+    <head>
+        <title>Shopping Cart</title>
+    <style>
+        body
+         { padding: 0px;
+           margin: 0px;
+           width: 100%;
+           height: 100vh;
+           background-color: cornflowerblue;
+           align-items: center;
+         }
+         .box
+         {
+            width: 100%;
+            height: 100vh;
+            background-color: cornflowerblue;
+            display: flex;
+            justify-content: center;        
+            flex-direction: column;
+            align-items: center;
+         }
+         img
+         {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+
+         }  
+         input
+         {
+            height: 100px;
+            width: 200px;
+            border: 1px solid white;
+            padding:0px;
+            border-radius: 5px;
+         }
+         p
+         {
+            color: white;
+            text-align: right;
+            width: 200px;
+         }
+         #submit
+         {
+            background-color: white;
+            color: cadetblue;
+            height:40px;
+            width:300px;
+            padding: 10px 20px;
+            border: 0px;
+            border-radius: 5px;
+         }
+         #submi:hover
+            {
+                background-color: blueviolet;
+            }
+         </style>
+    </head>
+         
+    <body>
+        <div class="box">  
+        <img src="data:image/webp;base64,UklGRhYMAABXRUJQVlA4TAoMAAAvvcAkAAU1bNsLSda3mp2edndVr+05y+O1bdu2bdu2jVnbto7X9nDd01W5rp4vlfRM0j/PFQ7btg0kRr7//Tdu/yG4bSNJkne2p3fncFcflaRq5gHE//ZL46Mhvov0gbEi3weRPvEJlug0ugMKARwqZrK/xdAFxzu7AUiJKTX7AAC9XH3xCF3w45UiUv48qXFInSdXoLDV4gXB5SEZuU6NV/B3Gi0IspUbP0qOwHKEThfk+Fs+ttSpccs+cOMFv8cMAazzn18sYdypgc6C3WN0RLTBXACH3MN3LCvsoqDXSxIfXbb7dtxOhtp5O261Bgfc4btgASLYLXQJj9PPWDqfWEMBvAD9xNIRwVg/CRsi1Sr7FxF00fnoiLGAp4QV94HjiKCsUxBq6sAGmqC8Gof+x2CxgvPC9JmGgK+8l4IzveFVd+A/wRgf4higLgFPYJugnOoRzwDnMN188Y3A+kpDiBrAxSgHvoSF56zlvdlmEFjTLXOdqHe/GgM/2ZN1QGwVsY52Oo2QXWUEwIrYcfwunBVPIMedIeifbrHPNjUpBEb7TMzV5xoAktDNO2Ly0RiyMEQMQkytIguLEIJy9NKffRTOOOWOxplzHJ6cc84ZjXu8rpUwjqVtH1G5p4aQIVw5Bh/gU2jq4bzPGeCUdRj1TAFOOYYxrYK/iJrrfdELXrX0q/8QPhqmtKeLMRC6lCul/OWN0PDIhwgv5IePyO5i8Lj2IZ6pIHTYVjufCVsnmHVAKQHX0hdxnN3oNBjLAK9v4BxmnE/4XB28bDnDjEIIq70ynisc3k7Gx3cLYVwDn3G2OVDDzPUNHwvgPeLOdVuJywO/sS0BJdBVHL4AcgMqCADR+Ex/QyeFi58XV5t+MxSuljgLfwIH/j6VLuTDJYGa7x4+W/vRsftrhIaHNzBqYCM+z480AD/kylzRE7nMNhJuF0dpOoKPYweUMDdwVjYxSmA3Ps7Jdraw564IgTmIPmeW49xyyDHMUXych3Eu2XcMH1sANcxuIhMJKGGGicXFFVnONsx2hI7nkQdgHHk6hYvPJqHP1ZeErq16zjJEsl8lj3Bxx89MwyzAx2oYy8JdwsVLteFf1gGxa+Pd4IUrcAsX/yj/QoYZgc/yZBhTJdzBxX9S5CjhXFQDTRAacdEQBx9wTQk1zF5cPNYADF+Lm+GjH3xMplwt93BxDF4qgY3E5iWqhg0Gvy94eK3Dw9se+pXBR2sYqLnnePAaA+MOvORHYH2Xmym0mqpfReMh5vWHMa/I8VETNgU6eYeHL4qBD5F6OS6O4OWkIeje4gmubR8FYy3XeXFR4syjSvdx+HpQd0roWO/vK0Js7UL3NPtxBLA6zTT4eHaUXRwOU8Rnv7CHGcGLYPslzqC3ZjON4PwJOIbpicvUMnjjncuOK6eM9RNbmBm4DPsPFiV0JF1DCM4LZcHQin0ZLDDPHCzNtURTwBUyZTPUfHMwNd9oabkPXeNDV/8WmYttaoncbKGDJWUlPSI6H41BdcZ8iRscNbivBLjkSg0LDvDIPrqqH034wbStAF2v4pGaQS2L01QiGAbLaYQfhz3Deo7URJU7R2EdRAivf1UBUxNWoSvtDvEH/mL1A4TFNdBFFEJ8LSBwLQxMQUhAhPQ5o6pZ1sLGlGXu6FPHPLYl82hLSpbxW3KV7naQgb+VYT68+WkLv4KX/1j64dKdK2wpXQWuwOVnbCi/Agpc+lPClpTCj+U1vwKKyHj4x9rPbpOBr5qgEpgSd9A//vInY/3lT40u1YdT+uqu+9ufWJZua3zJfoiw1XbPn1j6x1EVmEOkrrov5Jh5g7Ev553AYakPgCdv1fEBR+/aBhXatsFh9pLCZw1b6oCQgghmSrgjX4K/QU2r7DE2z9QRMkzb42AtbFYZWI/QycBjGThHlQQ+4cg6MaEr6Q8cZ2nFR5VHB+OI58dDKLkHHiLk0M8X8qEF/Gp7gPsqblthF7C5rijTMLNwHA2NYKxLg5CE7ofbxlb6u4LNZlZKyFH2O4Qd2JxVgC18WK7DUQHJcpYl4Ak0Jce6hohA53XbcST1abhDl8H0F4HVAj7EQRnPEfKawl5sjqJqU6gQIIXewtupDkzwGfuylRHqaFyzfBtx1OhwuudemHPYReEZcKivBB4fIYuAPQT8SnmNXQ7KwTncAouwWXlUscLuH0yiVIfr9dZS/L2koScq8wT3ME+Rd/Kh8tWZuJNV1xRvME/EJwcc4f90eBpp2IJO3g8jfFh9YX6OMJNomA+cA+PKIw4DH+IEnEp7DmxGSMM9QD2qLsGcyuBT6KxRhr5inlUTUYFButjH5eSj98Bd8vBeXrjLS/77MQ1z35ZmGqbXi3rM+WhDYSzLg33hzFfyHw4L8txz8vDJIPT16T1mG7SEDYEWnmPxTjdUcbIE5pH8CT2S00cMiaY4GYxRHHlMesAk+9XxAIunGgHYaF3M68tp9Dy1tXwIeXQRcMZbYx8DN0LIKrx7WDxRQ7IfZhCm0YkwzsBJhEQ8UFHKD2cJRWy1nrG2aIYaUMt1E27jGfvZaNoVgGflgGa2YBjdcqWZwmXfou6eROiiUFVqNUeWmWcsy+hZDs5ZZ/4Yhmy5UqNSOpYfy+wZTaeRSUsAOnNmyX+jmodpKGA/YAZCKg5empynJpRcOdpJLv5QTmhiYam4m+QiTkdALODflGyTqkcQDDASIRlbKAwqXq4lvewDKd5zhE4u/lMIrvUruS6tDNJLaqWTxS9eIWTTd+WYhwtexd9211yS5LpHxsnc3VGVvB/uMiG2QiMf29ADdDsE54n0z9Gj9ZN8RgRlgbBhGt3LI3yCMa1R83xSdhuhCcbsQCfCk+mS7uOyOpl5gMKe+XYjgrE+KyTFh9NS02U0xS3vJZGiyfxkzSqAGp22BcIVVVTRlxT6XTFltbBVNGlf9B+Zoj+DocwxW0kk60wDAHS6f8n5dn9oLnVKagJInWMALLn3J92n5HX6nTwABLjh89Ua6OQNwkeyn32nLuU8iZRWdPEeIRM+xHVFHvxEuqkpgWG+kur+q2sNqIklZ/BtJhPxNgDKKGwBvxwZfe4MBCrzKNRTUgsLAJBqrlE+4FfevyTig3LgR53pIPt1MsIoHdgZXDjACGOMFohGmqg666hLnDVQSn+jDVQbfOZRDQ42no88nAPUo27NnRHF34j7Xh30Dwh41/UHMNbS33i3fEN4PbSSZbYoWvpAHkYDnsO32qgC+111AbwrwSwB8kY5piEchTYPvjxojhzVjI6BB+Thp4OoYYO76KB8H1uO8HlT6wXIBfSIVJuLOTq67QsoodxQpu8ooEdaR/lMRxH1OqPGZMoI8LTZSuUKzyhaj8qkNMRDQDnqo3WyoQZWM2gizQhUcaCYAKO9VcKGP5KTh1EJ4b2czMNH/2TS9JMa4E49GrypOt3oo4kUGCsu9EPYy+caQkeT66h50ePJ08vTs4hH+URHhXVRuqJWSvNKlBVXzjahAioNcR9wTroV61J/ntCuc2cwS/+S3GcLj71UQgTGqcuLekhf3xEEZjb/QxAR5KFXAOEJtOa/JfzhrfboFxohQJ68kizDkYGlXQzyWsfQQ9QD/5GH44x6yde+0MT74p56qNkPSuCGQAsbbQFs2BxYce/Oi/CKcRSwj2ruOt6Rh/cKwJ2dWpoDmRpn820ygUGKEVpGAeY3OmI3Oqq0BqpbbJcVWgC26NBmBS95UqJ4ywH3qDgJRYf2eVKirt2bL+D84LufJJ8n4ziSig6VQlf0/iRTZvFYPQaROfVdXNQYdtwF/P0/xKkDaoaODcbLwCIaqWppezlZjie1NB24LuAOSqfRDAa4klJQTSTJSgJLAWtsUnzggESppMZoBbiOI6Ur+V6Q7KYjVkqDufNAuAiETpMYBZy3+gkpbAxsA+U9Rsj3RUx7VQbMqaNPfWUhgSbOS7wr5SLpAvaUjL60Ma2hniHkQ0fct1S+AyDk584/7J7yA+CXW+YZv5fEMux1XT8AANuUPPkfD0AHx3yCymDSQXi9clg3uQG/Ct5AJ7wSL5GHmf+yXAMOwK+SpvtHNJ3EX9ioixcnUqSPkuZw03hFiRRF9i+K1WgIHXqlpCjB6YLEUAl+hI74H1oR" alt="Shopping Cart" width="100" height="100">
+        <input type="text" placeholder="Username" id="username" name="username" required >
+        <input type="password" placeholder="Password" id="password" name="password" required>
+        <button type="submit" style="background-color: white; color: black; padding: 10px 20px; border: none; border-radius: 5px;">Login</button><br/>
+        <p>Forgot Password?</p>
+        </div>
+    </style>    
+    </body>
+    </html>
